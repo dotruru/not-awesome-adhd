@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>not awesome adhd</title>
+<meta name="description" content="from 'i think i might have adhd' to meds, in england, in order. with a switch for what's different as a woman. every line sourced.">
+<meta property="og:title" content="not awesome adhd">
+<meta property="og:description" content="from 'i think i might have adhd' to meds. in england. in order.">
+<meta property="og:image" content="assets/og.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7dcdb">
+<style>
+@font-face { font-family: hand; src: url(assets/fonts/hand.woff2) format("woff2"); font-display: swap; }
+/* one ink on paper. --ink is the darkest red that still reads as the reference; 4.68:1 on --paper */
+:root { --ink: #c0201b; --paper: #f7dcdb; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); }
+body { font-family: hand, "Comic Sans MS", cursive; text-transform: uppercase;
+  letter-spacing: .06em; font-size: 27px; line-height: 1.32; }
+/* light paper grain only, no fake ageing */
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .18; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .35  0 0 0 0 .35  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.page { position: relative; max-width: 1040px; margin: 0 auto; padding: 70px 60px 90px; }
+#ink { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+#ink path { fill: none; stroke: var(--ink); stroke-linecap: round; stroke-linejoin: round; }
+a { color: inherit; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 2px dashed var(--ink); outline-offset: 4px; }
+
+h1 { font-weight: normal; font-size: 92px; line-height: .95; margin: 70px 0 10px; letter-spacing: .03em; position: relative; }
+h1 .not { position: absolute; left: 70px; top: -62px; font-size: 64px; transform: rotate(-6deg); }
+.sub { margin: 0 0 34px; font-size: 26px; max-width: 640px; }
+
+.toggle { display: inline-flex; align-items: center; gap: 14px; background: none; border: 0; color: inherit;
+  font: inherit; text-transform: inherit; letter-spacing: inherit; cursor: pointer; padding: 6px 0; margin-bottom: 30px; }
+.toggle .box { display: inline-block; width: 30px; height: 30px; }
+.nojs .toggle { display: none; }
+
+.dear { margin: 6px 0 26px; }
+.step { display: grid; grid-template-columns: minmax(0, 640px) 1fr; column-gap: 46px; margin: 0 0 26px; }
+.step p { margin: 0; }
+.step .n { font-size: 40px; margin-right: 8px; }
+.wnote { display: none; font-size: 22px; line-height: 1.25; transform: rotate(-2.5deg); align-self: center; padding-left: 26px; }
+body.woman .wnote { display: block; }
+.step .say { margin: 26px 0 34px 30px; font-size: 30px; line-height: 1.35; }
+.say [data-mark=circle] { display: inline-block; margin-top: 26px; }
+span[data-mark] { white-space: nowrap; }
+.step .aside { font-size: 23px; margin-top: 8px; padding-left: 26px; }
+.step .src { font-size: 17px; letter-spacing: .05em; margin-top: 6px; }
+
+.bye { text-align: right; margin-top: 50px; font-size: 34px; }
+.small { text-align: right; font-size: 19px; margin-top: 10px; }
+
+@media (max-width: 760px) {
+  body { font-size: 22px; }
+  .page { padding: 40px 22px 70px; }
+  h1 { font-size: 58px; } h1 .not { font-size: 34px; left: 40px; top: -34px; }
+  .step { display: block; }
+  .step .say { font-size: 24px; margin-left: 18px; }
+  .wnote { margin: 10px 0 0 10px; padding-left: 22px; font-size: 19px; }
+  .small { text-align: left; }
+}
+@media print { body::before { display: none; } .toggle { display: none; } }
+</style>
+</head>
+<body class="woman">
+<main class="page" id="page">
+  <svg id="ink" aria-hidden="true" focusable="false"></svg>
+
+  <h1><span class="not">not</span><span data-mark="strike">awesome</span> adhd</h1>
+  <p class="sub">from "i think i might have it" to meds. in england. in order.</p>
+
+  <button class="toggle" id="toggle" aria-pressed="true">
+    <span class="box" id="box" aria-hidden="true"></span><span>read this as a woman</span>
+  </button>
+
+  <p class="dear">dear you,</p>
+
+  <section class="step" data-step="0">
+    <div class="main">
+      <p class="line"><span class="n">step 0:</span> do the asrs. 18 questions, 5 minutes. it's not a diagnosis. it's your opening line.</p>
+      <p class="src">sources: <a href="https://doi.org/10.1017/s0033291704002892">kessler 2005</a> · <a href="https://depts.washington.edu/psychres/wordpress/wp-content/uploads/2017/09/asrs_inst.pdf">asrs instructions</a> · <a href="https://nyulangone.org/files/adhd-screener.pdf">asrs screener</a> · <a href="https://doi.org/10.1186/s12888-020-02707-9">young 2020</a> · <a href="steps/00-screen.md">quotes</a></p>
+    </div>
+    <p class="wnote" data-mark="tick">scored low? screens can miss women. if it fits, go anyway.</p>
+  </section>
+
+  <section class="step" data-step="1">
+    <div class="main">
+      <p class="line"><span class="n">step 1:</span> write down what's hard. since when. what it costs you. old school reports count.</p>
+      <p class="src">sources: <a href="https://doi.org/10.1186/s12888-020-02707-9">young 2020</a> · <a href="steps/01-write-it-down.md">quotes</a></p>
+    </div>
+    <p class="wnote" data-mark="tick">"you seem fine" is the mask working. write what it costs to look fine.</p>
+  </section>
+
+  <section class="step" data-step="2">
+    <div class="main">
+      <p class="line"><span class="n">step 2:</span> call your gp. don't <span data-mark="strike">ask to be looked into.</span> say:</p>
+      <p class="say">"i want an adhd referral under<br><span data-mark="circle">right to choose</span>."</p>
+      <p class="aside">some areas cap it. check the provider is taking people.</p>
+      <p class="aside">diagnosed abroad? bring the papers. it might not count here. mine from kazakhstan didn't.</p>
+      <p class="src">sources: <a href="https://www.england.nhs.uk/long-read/patient-choice-guidance/">nhs england choice</a> · <a href="https://adhduk.co.uk/right-to-choose/right-to-choose-learning-about-nhs-right-to-choose/">adhd uk</a> · <a href="https://leicesterleicestershireandrutland.icb.nhs.uk/?p=27068">llr icb caps</a> · <a href="https://primarycare.northeastlondon.icb.nhs.uk/wp-content/uploads/2023/08/Methylphenidate-lisdexamfetamine-dexamfetamine-and-atomoxetine-adult-ADHD-SCG_07.2023.pdf">nel icb abroad</a> · <a href="https://www.norfolkandsuffolk.icb.nhs.uk/?p=3113">norfolk &amp; suffolk icb</a> · <a href="https://doi.org/10.1186/s12888-020-02707-9">young 2020</a> · <a href="https://www.nhs.uk/conditions/adhd-adults/">nhs</a> · <a href="steps/02-gp.md">quotes</a></p>
+    </div>
+    <p class="wnote" data-mark="tick">if they say anxiety or depression: those can come with adhd, not instead of it.</p>
+  </section>
+
+  <section class="step" data-step="3">
+    <div class="main">
+      <p class="line"><span class="n">step 3:</span> pick a provider by the <span data-mark="under">wait to meds</span>, not the wait to assessment. ask: do you do shared care?</p>
+      <p class="src">sources: <a href="https://www.healthwatch.co.uk/blog/2025-08-27/hidden-wait-be-prescribed-adhd-medication">healthwatch</a> · <a href="https://oxfordhealth.nhs.uk/oxon-adult-adhd/patients/">oxford health</a> · <a href="https://www.england.nhs.uk/long-read/report-of-the-independent-adhd-taskforce-part-2/">adhd taskforce</a> · <a href="https://psychiatry-uk.com/private-adult-adhd-service/">psychiatry uk</a> · <a href="steps/03-provider.md">quotes</a></p>
+    </div>
+  </section>
+
+  <section class="step" data-step="4">
+    <div class="main">
+      <p class="line"><span class="n">step 4:</span> forms. questionnaires, plus someone who knew you as a kid.</p>
+      <p class="src">sources: <a href="https://doi.org/10.1186/s12888-020-02707-9">young 2020</a> · <a href="https://www.nhs.uk/conditions/adhd-adults/">nhs</a> · <a href="steps/04-forms.md">quotes</a></p>
+    </div>
+  </section>
+
+  <section class="step" data-step="5">
+    <div class="main">
+      <p class="line"><span class="n">step 5:</span> the assessment. a long call about your whole life. bring your list from step 1.</p>
+      <p class="src">sources: <a href="https://cnwl.nhs.uk/services/mental-health-services/cnwl-adult-adhd-service/adhd-assessment-and-treatment">cnwl</a> · <a href="https://oxfordhealth.nhs.uk/oxon-adult-adhd/referrals/assessment/">oxford health</a> · <a href="https://doi.org/10.1017/S0033291708004959">antshel 2009</a> · <a href="steps/05-assessment.md">quotes</a></p>
+    </div>
+    <p class="wnote" data-mark="tick">talk about the effort, not the result. a high iq doesn't rule it out.</p>
+  </section>
+
+  <section class="step" data-step="6">
+    <div class="main">
+      <p class="line"><span class="n">step 6:</span> titration. weeks of finding your dose. track sleep, food, mood, heart.</p>
+      <p class="src">sources: <a href="https://primarycare.northeastlondon.icb.nhs.uk/wp-content/uploads/2023/08/Methylphenidate-lisdexamfetamine-dexamfetamine-and-atomoxetine-adult-ADHD-SCG_07.2023.pdf">nel shared care guideline</a> · <a href="https://doi.org/10.3389/fpsyt.2023.1306194">de jong 2023</a> · <a href="steps/06-titration.md">quotes</a></p>
+    </div>
+    <p class="wnote" data-mark="tick">track your cycle too. some women say meds feel weaker the week before a period.</p>
+  </section>
+
+  <section class="step" data-step="7">
+    <div class="main">
+      <p class="line"><span class="n">step 7:</span> shared care. your gp takes over the prescription. now it's normal nhs meds.</p>
+      <p class="aside">gp refused shared care? your nhs adhd provider may keep prescribing, if willing.</p>
+      <p class="src">sources: <a href="https://www.nice.org.uk/guidance/ng87/chapter/Recommendations">nice ng87</a> · <a href="https://www.england.nhs.uk/wp-content/uploads/2026/03/26-27NHSPS-SD-ADHD-and-Autism-Payment-Guidance.pdf">nhs england 2026/27</a> · <a href="steps/07-shared-care.md">quotes</a></p>
+    </div>
+  </section>
+
+  <section class="step" data-step="8">
+    <div class="main">
+      <p class="line"><span class="n">step 8:</span> they said no? see another gp at the practice. you can complain.</p>
+      <p class="src">sources: <a href="https://www.healthwatch.co.uk/advice-and-information/2025-02-03/getting-second-opinion-about-your-care">healthwatch</a> · <a href="https://www.england.nhs.uk/contact-us/feedback-and-complaints/complaint/">nhs england complaints</a> · <a href="https://www.healthwatchnorthyorkshire.co.uk/node/384">healthwatch n. yorks</a> · <a href="steps/08-refused.md">quotes</a></p>
+    </div>
+    <p class="wnote" data-mark="tick">bring someone. it's harder to brush off two people.</p>
+  </section>
+
+  <section class="step" data-step="9">
+    <div class="main">
+      <p class="line"><span class="n">step 9:</span> going private? faster, not cheap. get shared care agreed before you pay.</p>
+      <p class="src">sources: <a href="https://www.priorygroup.com/adhd/private-adhd-assessments">priory</a> · <a href="https://psychiatry-uk.com/private-adult-adhd-service/">psychiatry uk</a> · <a href="https://www.norfolkandsuffolk.icb.nhs.uk/health/pharmacies-medicines-prescriptions/gp-prescribing-adhd-medications/">norfolk &amp; suffolk icb</a> · <a href="https://www.bma.org.uk/advice-and-support/gp-practices/prescribing/prescribing-in-general-practice/shared-care-prescribing">bma</a> · <a href="steps/09-private.md">quotes</a></p>
+    </div>
+  </section>
+
+  <section class="step" data-step="10">
+    <div class="main">
+      <p class="line"><span class="n">not in england?</span> right to choose is england only. not scotland, wales or ni. ask your gp how referral works where you are.</p>
+      <p class="src">sources: <a href="https://adhduk.co.uk/right-to-choose/right-to-choose-learning-about-nhs-right-to-choose/">adhd uk</a> · <a href="https://www.gov.uk/government/publications/the-nhs-choice-framework/the-nhs-choice-framework-what-choices-are-available-to-me-in-the-nhs">nhs choice framework</a> · <a href="steps/10-not-in-england.md">quotes</a></p>
+    </div>
+  </section>
+
+  <p class="bye"><span data-mark="wavy">- dotruru.</span></p>
+  <p class="small">checked 11 dec 2026 · every quote in <a href="https://github.com/dotruru/not-awesome-adhd/tree/main/steps">steps/</a> · not medical advice · <a href="https://github.com/dotruru/not-awesome-adhd/issues/new/choose">fix me on github</a></p>
+</main>
+
+<script>
+document.documentElement.classList.remove('nojs');
+// hand-drawn marks: seeded, so every visit draws the same page
+const page = document.getElementById('page'), svg = document.getElementById('ink'), toggle = document.getElementById('toggle');
+let R;
+const seed = s => { R = () => (s = s * 16807 % 2147483647) / 2147483647; };
+const j = a => (R() - .5) * 2 * a;
+const smooth = p => { let d = `M${p[0][0]},${p[0][1]}`;
+  for (let i = 1; i < p.length - 1; i++) d += ` Q${p[i][0]},${p[i][1]} ${(p[i][0]+p[i+1][0])/2},${(p[i][1]+p[i+1][1])/2}`;
+  const l = p[p.length-1]; return d + ` L${l[0]},${l[1]}`; };
+const add = (d, w) => { const e = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  e.setAttribute('d', d); e.setAttribute('stroke-width', w); svg.appendChild(e); };
+const box = el => { const r = el.getBoundingClientRect(), p = page.getBoundingClientRect();
+  return { x: r.left - p.left, y: r.top - p.top, w: r.width, h: r.height }; };
+
+const marks = {
+  circle(b) {       // two brush loops round the one phrase that matters
+    const pad = Math.min(26, b.x - 6), cx = b.x + b.w/2, cy = b.y + b.h/2 + 2, rx = b.w/2 + pad, ry = b.h/2 + 20;
+    for (let k = 0; k < 2; k++) {
+      const pts = [], a0 = -2.6 + j(.3), ph = R()*6;
+      for (let i = 0; i <= 64; i++) { const t = a0 + i/64 * Math.PI*2*1.1, s = 1 + .05*Math.sin(t*2+ph) + k*.05;
+        pts.push([cx + Math.cos(t)*rx*s, cy + Math.sin(t)*ry*s*(1+k*.08) - k*3]); }
+      add(smooth(pts), k ? 6 : 10);
+    }
+  },
+  strike(b) {
+    const pts = [], y = b.y + b.h*.55;
+    for (let i = 0; i <= 8; i++) pts.push([b.x - 6 + i/8*(b.w+12), y + j(3) + (i/8-.5)*-5]);
+    add(smooth(pts), b.h > 60 ? 9 : 5);
+  },
+  under(b) {
+    const pts = [], y = b.y + b.h - 2;
+    for (let i = 0; i <= 6; i++) pts.push([b.x - 4 + i/6*(b.w+14), y + j(2) + i*.6]);
+    add(smooth(pts), 7);
+  },
+  wavy(b) {
+    const pts = [], y = b.y + b.h + 6;
+    for (let i = 0; i <= 40; i++) pts.push([b.x - 50 + i/40*(b.w+60), y + Math.sin(i*1.3)*6 + j(1)]);
+    add(smooth(pts), 6);
+  },
+  tick(b) {         // small arrow from a note back to its step
+    const x = b.x + 4, y = b.y + 18;
+    add(smooth([[x+14,y+2],[x+4,y+1],[x-8,y]]), 3.5);
+    add(smooth([[x-1,y-7],[x-8,y],[x-1,y+7]]), 3.5);
+  }
+};
+function checkbox(el, on) {
+  const b = box(el), x = b.x, y = b.y, s = b.w;
+  add(smooth([[x+j(2),y+j(2)],[x+s+j(2),y+j(2)],[x+s+j(2),y+s+j(2)],[x+j(2),y+s+j(2)],[x+j(2),y+j(2)]]), 3.5);
+  if (on) { add(smooth([[x-4,y-6],[x+s/2,y+s/2+j(2)],[x+s+6,y+s+4]]), 6);
+            add(smooth([[x+s+5,y-5],[x+s/2,y+s/2+j(2)],[x-5,y+s+6]]), 6); }
+}
+function draw() {
+  svg.innerHTML = ''; seed(11);
+  svg.setAttribute('width', page.scrollWidth); svg.setAttribute('height', page.scrollHeight);
+  document.querySelectorAll('[data-mark]').forEach(el => {
+    if (el.offsetParent !== null) marks[el.dataset.mark](box(el)); });
+  checkbox(document.getElementById('box'), document.body.classList.contains('woman'));
+}
+function set(on) {
+  document.body.classList.toggle('woman', on); toggle.setAttribute('aria-pressed', on);
+  const u = new URL(location); on ? u.searchParams.set('as', 'woman') : u.searchParams.delete('as');
+  history.replaceState(null, '', u); draw();
+}
+toggle.onclick = () => set(!document.body.classList.contains('woman'));
+addEventListener('resize', draw);
+set(new URLSearchParams(location.search).get('as') === 'woman');
+document.fonts.ready.then(draw);
+</script>
+</body>
+</html>
