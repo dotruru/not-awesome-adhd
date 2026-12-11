@@ -8,7 +8,7 @@ There are no apps and no books yet. They go in once someone here has actually us
 - [NHS: ADHD in adults](https://www.nhs.uk/conditions/adhd-adults/): the official overview. Use it to check that what you wrote in step 1 matches what they look for.
 - [ASRS v1.1 screener](https://nyulangone.org/files/adhd-screener.pdf): the 18-question screener from step 0. Print it out and bring it with you.
 - [ADHD UK: Right to Choose](https://adhduk.co.uk/right-to-choose/right-to-choose-learning-about-nhs-right-to-choose/): the clearest explanation of Right to Choose. "Your GP writes the referral letter, you can write the envelope."
-- [NHS England: patient choice guidance](https://www.england.nhs.uk/long-read/patient-choice-guidance/): the actual rule. Quote it if your GP says Right to Choose doesn't apply to ADHD.
+- [NHS England: patient choice guidance](https://www.england.nhs.uk/long-read/patient-choice-guidance/): the actual guidance. It says ADHD assessments may be covered by the right to choose.
 
 ## when it's not going well
 - [Healthwatch: the hidden wait for ADHD medication](https://www.healthwatch.co.uk/blog/2025-08-27/hidden-wait-be-prescribed-adhd-medication): evidence that the wait for meds is a real, separate wait.

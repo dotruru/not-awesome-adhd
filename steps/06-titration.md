@@ -1,7 +1,7 @@
 # step 6: titration
 
 ## on the page
-**step 6:** titration. weeks of finding your dose. track sleep, food, mood, heart.
+**step 6:** titration. weeks of finding your dose. track sleep, weight, mood, heart.
 
 ## the longer version
 Titration means starting on a low dose and adjusting it, usually once a week, until it works with side effects you can live with. At each change your blood pressure and pulse are checked, along with your mood and sleep. A sleep diary helps. Your weight is checked at the start and again later on. This guide names no doses, because your dose is for your prescriber to set.

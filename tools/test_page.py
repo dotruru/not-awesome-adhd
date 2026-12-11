@@ -54,7 +54,8 @@ class PageContract(unittest.TestCase):
 
     def test_share_preview(self):
         self.assertIn('property="og:title"', HTML)
-        self.assertIn('property="og:image"', HTML)
+        self.assertIn('<meta property="og:image" content="https://dotruru.github.io/not-awesome-adhd/assets/og.png">', HTML)
+        self.assertIn('<meta property="og:url" content="https://dotruru.github.io/not-awesome-adhd/">', HTML)
         self.assertTrue((ROOT / "assets/og.png").is_file())
 
     def test_ink_contrast_meets_aa(self):
@@ -68,6 +69,18 @@ class PageContract(unittest.TestCase):
 
         a, b = sorted([lum(ink), lum(paper)])
         self.assertGreaterEqual((b + 0.05) / (a + 0.05), 4.5)
+
+    def test_ink_layer_is_reset_before_measuring(self):
+        # the svg sits inside .page; measuring before shrinking it lets it only ever grow
+        draw = re.search(r"function draw\(\) {(.*?)\n}", HTML, re.S).group(1)
+        reset = draw.find("svg.setAttribute('width', 0)")
+        measure = draw.find("page.scrollWidth")
+        self.assertNotEqual(reset, -1)
+        self.assertLess(reset, measure)
+
+    def test_grain_is_light_enough_for_contrast(self):
+        opacity = float(re.search(r"body::before {[^}]*opacity: ([.\d]+)", HTML).group(1))
+        self.assertLessEqual(opacity, 0.10)
 
     def test_signed_and_dated(self):
         self.assertIn("- dotruru.", HTML)

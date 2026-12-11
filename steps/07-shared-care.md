@@ -1,7 +1,7 @@
 # step 7: shared care
 
 ## on the page
-**step 7:** shared care. your gp takes over the prescription. now it's normal nhs meds.
+**step 7:** shared care. once your dose is stable, your gp takes over prescribing.
 
 gp refused shared care? your nhs adhd provider may keep prescribing, if willing.
 

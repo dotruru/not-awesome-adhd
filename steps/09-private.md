@@ -1,7 +1,7 @@
 # step 9: going private
 
 ## on the page
-**step 9:** going private? faster, not cheap. get shared care agreed before you pay.
+**step 9:** going private? faster, not cheap. ask your gp about shared care before you pay.
 
 ## the longer version
 Private assessments are faster. Priory, for example, says you get your diagnosis and report within 4 to 6 weeks. They cost real money: Priory lists £1,028 for an adult assessment, and Psychiatry UK lists £750 for the assessment plus £750 for 12 weeks of titration, not counting the medication. These are the providers' own prices, so check them yourself.

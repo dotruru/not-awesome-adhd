@@ -39,6 +39,6 @@ This is a map of the process, written by someone going through it. It isn't a di
 
 ## Licence
 
-The writing is under [CC BY 4.0](LICENSE) and the code under [MIT](LICENSE-CODE). The handwriting font is [Nanum Pen Script](assets/fonts/OFL.txt), under the SIL Open Font License.
+The writing is under [CC BY 4.0](LICENSE) and the code under [MIT](LICENSE-CODE). The handwriting font is a renamed subset of Nanum Pen Script ("Not Awesome Hand"), under the [SIL Open Font License](assets/fonts/OFL.txt).
 
 - dotruru

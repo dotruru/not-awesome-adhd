@@ -25,8 +25,11 @@ def normalise(s: str) -> str:
 def page_steps(page: str) -> dict:
     steps = {}
     for n, body in re.findall(r'<section class="step" data-step="(\d+)">(.*?)</section>', page, re.S):
-        main = re.search(r'<div class="main">(.*?)</div>', body, re.S).group(1)
-        main = re.sub(r'<p class="src">.*?</p>', "", main, flags=re.S)
+        m = re.search(r'<div class="main">(.*?)</div>', body, re.S)
+        if not m:
+            steps[n] = None
+            continue
+        main = re.sub(r'<p class="src">.*?</p>', "", m.group(1), flags=re.S)
         note = re.search(r'<p class="wnote"[^>]*>(.*?)</p>', body, re.S)
         steps[n] = {"main": normalise(main), "note": normalise(note.group(1)) if note else ""}
     return steps
@@ -47,9 +50,15 @@ def main(root: Path = ROOT) -> int:
     root = Path(root)
     problems = []
     for n, page in page_steps((root / "index.html").read_text(encoding="utf-8")).items():
+        if page is None:
+            problems.append(f"step {n}: no main block (<div class=\"main\">) in index.html")
+            continue
         files = sorted((root / "steps").glob(f"{int(n):02d}-*.md"))
         if not files:
             problems.append(f"step {n}: no steps/{int(n):02d}-*.md")
+            continue
+        if len(files) > 1:
+            problems.append(f"step {n}: more than one steps/{int(n):02d}-*.md: " + ", ".join(f.name for f in files))
             continue
         md = md_step(files[0].read_text(encoding="utf-8"))
         for key, label in (("main", "on the page"), ("note", "as a woman")):

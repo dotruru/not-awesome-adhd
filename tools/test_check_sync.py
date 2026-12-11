@@ -90,6 +90,18 @@ class CheckSync(unittest.TestCase):
         self.assertEqual(code, 1)
         self.assertIn("step 1: no steps/01-*.md", out)
 
+    def test_two_files_for_one_step_fails(self):
+        code, out = run(repo(files={"00-screen.md": MD0, "00-screen-v2.md": MD0, "01-write.md": MD1}))
+        self.assertEqual(code, 1)
+        self.assertIn("step 0: more than one steps/00-*.md", out)
+
+    def test_section_without_main_block_names_step(self):
+        page = PAGE.replace('<div class="main"><p class="line"><span class="n">step 1:</span> write it down.</p></div>',
+                            '<p class="line">step 1: write it down.</p>')
+        code, out = run(repo(page=page))
+        self.assertEqual(code, 1)
+        self.assertIn("step 1: no main block", out)
+
     def test_real_repo_in_sync(self):
         code, out = run(Path(__file__).resolve().parent.parent)
         self.assertEqual(code, 0, out)

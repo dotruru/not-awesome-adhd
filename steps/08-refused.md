@@ -4,10 +4,10 @@
 **step 8:** they said no? see another gp at the practice. you can complain.
 
 ## the longer version
-Whether you get a referral depends on whether your GP thinks it's clinically needed. If you disagree, you can get a second opinion by asking to see a different GP at your practice. You can also complain, either to the practice itself or to your local health board (the ICB), but not to both. If that doesn't resolve it, the next step is the Public Service Ombudsman, which used to be called the Parliamentary and Health Service Ombudsman.
+Whether you get a referral depends on whether your GP thinks it's clinically needed. If you disagree, you can get a second opinion by asking to see a different GP at your practice. You can also complain, either to the practice itself or to the commissioner of the service, but not to both.
 
 ## as a woman
-bring someone. it's harder to brush off two people.
+bring someone. they can help you explain.
 
 You can take a relative or friend to a GP appointment for support. NICE also says adults with ADHD should be asked whether they want a partner, friend or carer with them when treatment is discussed.
 

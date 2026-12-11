@@ -7,7 +7,8 @@
 <meta name="description" content="from 'i think i might have adhd' to meds, in england, in order. with a switch for what's different as a woman. every line sourced.">
 <meta property="og:title" content="not awesome adhd">
 <meta property="og:description" content="from 'i think i might have adhd' to meds. in england. in order.">
-<meta property="og:image" content="assets/og.png">
+<meta property="og:image" content="https://dotruru.github.io/not-awesome-adhd/assets/og.png">
+<meta property="og:url" content="https://dotruru.github.io/not-awesome-adhd/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#f7dcdb">
 <style>
@@ -19,7 +20,7 @@ html, body { margin: 0; background: var(--paper); color: var(--ink); }
 body { font-family: hand, "Comic Sans MS", cursive; text-transform: uppercase;
   letter-spacing: .06em; font-size: 27px; line-height: 1.32; }
 /* light paper grain only, no fake ageing */
-body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .18; mix-blend-mode: multiply;
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .10; mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55  0 0 0 0 .35  0 0 0 0 .35  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
 .page { position: relative; max-width: 1040px; margin: 0 auto; padding: 70px 60px 90px; }
 #ink { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
@@ -127,7 +128,7 @@ span[data-mark] { white-space: nowrap; }
 
   <section class="step" data-step="6">
     <div class="main">
-      <p class="line"><span class="n">step 6:</span> titration. weeks of finding your dose. track sleep, food, mood, heart.</p>
+      <p class="line"><span class="n">step 6:</span> titration. weeks of finding your dose. track sleep, weight, mood, heart.</p>
       <p class="src">sources: <a href="https://primarycare.northeastlondon.icb.nhs.uk/wp-content/uploads/2023/08/Methylphenidate-lisdexamfetamine-dexamfetamine-and-atomoxetine-adult-ADHD-SCG_07.2023.pdf">nel shared care guideline</a> · <a href="https://doi.org/10.3389/fpsyt.2023.1306194">de jong 2023</a> · <a href="https://github.com/dotruru/not-awesome-adhd/blob/main/steps/06-titration.md">quotes</a></p>
     </div>
     <p class="wnote" data-mark="tick">track your cycle too. some women say meds feel weaker the week before a period.</p>
@@ -135,7 +136,7 @@ span[data-mark] { white-space: nowrap; }
 
   <section class="step" data-step="7">
     <div class="main">
-      <p class="line"><span class="n">step 7:</span> shared care. your gp takes over the prescription. now it's normal nhs meds.</p>
+      <p class="line"><span class="n">step 7:</span> shared care. once your dose is stable, your gp takes over prescribing.</p>
       <p class="aside">gp refused shared care? your nhs adhd provider may keep prescribing, if willing.</p>
       <p class="src">sources: <a href="https://www.nice.org.uk/guidance/ng87/chapter/Recommendations">nice ng87</a> · <a href="https://www.england.nhs.uk/wp-content/uploads/2026/03/26-27NHSPS-SD-ADHD-and-Autism-Payment-Guidance.pdf">nhs england 2026/27</a> · <a href="https://github.com/dotruru/not-awesome-adhd/blob/main/steps/07-shared-care.md">quotes</a></p>
     </div>
@@ -146,12 +147,12 @@ span[data-mark] { white-space: nowrap; }
       <p class="line"><span class="n">step 8:</span> they said no? see another gp at the practice. you can complain.</p>
       <p class="src">sources: <a href="https://www.healthwatch.co.uk/advice-and-information/2025-02-03/getting-second-opinion-about-your-care">healthwatch</a> · <a href="https://www.england.nhs.uk/contact-us/feedback-and-complaints/complaint/">nhs england complaints</a> · <a href="https://www.healthwatchnorthyorkshire.co.uk/node/384">healthwatch n. yorks</a> · <a href="https://github.com/dotruru/not-awesome-adhd/blob/main/steps/08-refused.md">quotes</a></p>
     </div>
-    <p class="wnote" data-mark="tick">bring someone. it's harder to brush off two people.</p>
+    <p class="wnote" data-mark="tick">bring someone. they can help you explain.</p>
   </section>
 
   <section class="step" data-step="9">
     <div class="main">
-      <p class="line"><span class="n">step 9:</span> going private? faster, not cheap. get shared care agreed before you pay.</p>
+      <p class="line"><span class="n">step 9:</span> going private? faster, not cheap. ask your gp about shared care before you pay.</p>
       <p class="src">sources: <a href="https://www.priorygroup.com/adhd/private-adhd-assessments">priory</a> · <a href="https://psychiatry-uk.com/private-adult-adhd-service/">psychiatry uk</a> · <a href="https://www.norfolkandsuffolk.icb.nhs.uk/health/pharmacies-medicines-prescriptions/gp-prescribing-adhd-medications/">norfolk &amp; suffolk icb</a> · <a href="https://www.bma.org.uk/advice-and-support/gp-practices/prescribing/prescribing-in-general-practice/shared-care-prescribing">bma</a> · <a href="https://github.com/dotruru/not-awesome-adhd/blob/main/steps/09-private.md">quotes</a></p>
     </div>
   </section>
@@ -221,6 +222,7 @@ function checkbox(el, on) {
 }
 function draw() {
   svg.innerHTML = ''; seed(11);
+  svg.setAttribute('width', 0); svg.setAttribute('height', 0);  // shrink first, or the layer only ever grows
   svg.setAttribute('width', page.scrollWidth); svg.setAttribute('height', page.scrollHeight);
   document.querySelectorAll('[data-mark]').forEach(el => {
     if (el.offsetParent !== null) marks[el.dataset.mark](box(el)); });
