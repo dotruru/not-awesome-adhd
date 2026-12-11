@@ -13,7 +13,8 @@ Adults with ADHD and a high IQ show the same patterns of difficulty as adults wi
 
 ## sources
 - CNWL NHS FT, adult ADHD service, https://cnwl.nhs.uk/services/mental-health-services/cnwl-adult-adhd-service/adhd-assessment-and-treatment
-  > "This is usually a virtual assessment, although we can offer face to face assessments if required." / "This usually take 1.5 – 2hours."
+  > "This is usually a virtual assessment, although we can offer face to face assessments if required."
+  > "This usually take 1.5 – 2hours. You may need a second appointment to complete the assessment."
 - Oxford Health NHS FT, adult ADHD assessment, https://oxfordhealth.nhs.uk/oxon-adult-adhd/referrals/assessment/
   > "The assessment will take between 90 minutes and 3 hours."
 - Young S et al. (2020), BMC Psychiatry, https://doi.org/10.1186/s12888-020-02707-9
@@ -21,4 +22,4 @@ Adults with ADHD and a high IQ show the same patterns of difficulty as adults wi
 - Antshel KM et al. (2009), *Psychological Medicine*, https://doi.org/10.1017/S0033291708004959
   > "Our data suggest that adults with ADHD and a high IQ display patterns of functional impairments, familiality and psychiatric co-morbidities that parallel those found in the average-IQ adult ADHD population."
 
-Checked 11 Dec 2026. The CNWL and Oxford quotes were read through a page summariser, so check them on the page.
+Checked 11 Dec 2026. All quotes checked word for word against the live pages.
