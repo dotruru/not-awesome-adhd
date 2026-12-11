@@ -5,3 +5,4 @@ sources/papers/
 .DS_Store
 docs/
 refs/
+__pycache__/
