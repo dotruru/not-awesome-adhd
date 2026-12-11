@@ -1,0 +1,1 @@
+- [2026-12-11-1902 not-awesome-adhd still-v2](2026-12-11-1902-not-awesome-adhd-still-v2.md): 21 claims, 17 FINE / 4 SOFT→rewritten / 0 WRONG, 36 sources
