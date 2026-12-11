@@ -45,6 +45,13 @@ class PageContract(unittest.TestCase):
         for n, body in steps:
             self.assertEqual(len(re.findall(r'<p class="line">', body)), 1, f"step {n}")
 
+    def test_quotes_links_point_at_real_step_files(self):
+        links = re.findall(r'href="([^"]*steps/[^"]+)">quotes</a>', HTML)
+        self.assertEqual(len(links), 11)
+        for href in links:
+            self.assertTrue(href.startswith("https://github.com/dotruru/not-awesome-adhd/blob/main/steps/"), href)
+            self.assertTrue((ROOT / "steps" / href.rsplit("/", 1)[1]).is_file(), href)
+
     def test_share_preview(self):
         self.assertIn('property="og:title"', HTML)
         self.assertIn('property="og:image"', HTML)
