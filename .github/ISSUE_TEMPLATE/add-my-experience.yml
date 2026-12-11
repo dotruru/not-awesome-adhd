@@ -1,0 +1,29 @@
+name: add my experience
+description: what happened to you at one of the steps
+title: "experience: step N"
+labels: ["experience"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **issues are public.** anyone can read this, forever.
+        leave out names, places, your gp practice, dates, and anything that identifies you or someone else.
+        if something you share ends up on the page, it's paraphrased. you're only credited if you ask to be.
+  - type: input
+    id: step
+    attributes:
+      label: which step?
+      placeholder: "step 2"
+  - type: textarea
+    id: what
+    attributes:
+      label: what happened, and what do you wish you'd known?
+    validations:
+      required: true
+  - type: dropdown
+    id: credit
+    attributes:
+      label: credit
+      options:
+        - don't credit me
+        - credit my github username

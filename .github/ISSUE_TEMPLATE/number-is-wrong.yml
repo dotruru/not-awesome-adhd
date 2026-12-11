@@ -1,0 +1,25 @@
+name: something's wrong
+description: a wait time, price, rule or link on the page is wrong or out of date
+title: "step N: "
+labels: ["fix"]
+body:
+  - type: input
+    id: step
+    attributes:
+      label: which step?
+      placeholder: "step 3"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: what's wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: source (a link that says so)
+      description: an nhs, icb, nice or provider page is best. we only change a line if a source backs it up.
+    validations:
+      required: true

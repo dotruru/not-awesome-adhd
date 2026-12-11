@@ -8,7 +8,7 @@ A one-page, handwritten guide that takes you from "I think I might have ADHD" to
 
 ## Why this exists
 
-GitHub has plenty of ADHD repos: focus apps, AI prompts that answer you in bullet points, and "awesome" lists of productivity tools. I searched GitHub for "right to choose adhd", "adhd assessment uk", "adhd nhs" and "adhd diagnosis adult", and every search came back empty. Nobody had written down the boring part, which is how you actually get assessed and treated. Almost nothing was written for women.
+GitHub has plenty of ADHD repos: focus apps, AI prompts that answer you in bullet points, and "awesome" lists of productivity tools. A GitHub search for "right to choose adhd", "adhd assessment uk", "adhd nhs" or "adhd diagnosis adult" finds nothing (checked December 2026). Nobody had written down the boring part, which is how you actually get assessed and treated. Almost nothing was written for women.
 
 This repo covers that part, and it's honest about the bits that aren't awesome.
 
