@@ -1,13 +1,27 @@
 # step 6: titration
 
 ## on the page
-**step 6:** titration. weeks of finding your dose. track sleep, weight, mood, heart.
+**Step 6 · Get treated**
+
+**Find the right dose**
+
+**What happens**
+
+If you’re diagnosed and choose medication, your prescriber adjusts the dose until it works for you. This is called titration, and it takes weeks.
+
+**What to do**
+
+Keep notes on your sleep, mood and side effects. They’ll also check your weight, blood pressure and pulse.
+
+**Good to know**
+
+This guide doesn’t list doses, because your prescriber decides yours.
 
 ## the longer version
 Titration means starting on a low dose and adjusting it, usually once a week, until it works with side effects you can live with. At each change your blood pressure and pulse are checked, along with your mood and sleep. A sleep diary helps. Your weight is checked at the start and again later on. This guide names no doses, because your dose is for your prescriber to set.
 
 ## as a woman
-track your cycle too. some women say meds feel weaker the week before a period.
+Track your cycle too. Some women say their medication works less well the week before their period. There’s very little research on this, so show your prescriber your notes.
 
 This has barely been studied. A Dutch case series of nine women describes ADHD and mood symptoms getting worse in the week before a period, and their usual stimulant dose not working well enough. If you notice a pattern, bring your notes to your prescriber.
 

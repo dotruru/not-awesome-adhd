@@ -1,6 +1,6 @@
 # not awesome adhd
 
-A one-page, handwritten guide that takes you from "I think I might have ADHD" to having meds, in England, step by step. There's a switch at the top called **read this as a woman**. Turning it on adds notes in the margin about what's different for women.
+A one-page guide that takes you from "I think I might have ADHD" to having meds, in England, step by step. There's a switch at the top called **read this as a woman**. Turning it on adds notes about what's different for women.
 
 **The page:** https://dotruru.github.io/not-awesome-adhd/ (add `?as=woman` to the link to share it with the notes already on)
 
@@ -16,10 +16,12 @@ This repo covers that part, and it's honest about the bits that aren't awesome.
 
 | | |
 |---|---|
-| [`index.html`](index.html) | the page: one file, no build step, nothing loaded from other sites |
+| [`index.html`](index.html) | the page: no build step, nothing loaded from other sites |
 | [`steps/`](steps) | one file per step: the line from the page, a longer version, the note for women, and every source **with the exact quote** that backs it up |
 | [`list.md`](list.md) | the places worth knowing about, each with a one-line note on what to use it for |
 | [`sources/`](sources) | the fact-check records: every claim, its verdict, and what had to be rewritten |
+| [`design.md`](design.md) | why the page looks the way it does, and the reading research behind it |
+| [`assets/`](assets) | the pictures and fonts, and [where they came from](assets/CREDITS.md) |
 | `wish-i-knew.md` | coming soon. It will be written from my own notes, not researched. |
 
 ## How it was checked
@@ -39,6 +41,6 @@ This is a map of the process, written by someone going through it. It isn't a di
 
 ## Licence
 
-The writing is under [CC BY 4.0](LICENSE) and the code under [MIT](LICENSE-CODE). The handwriting font is a renamed subset of Nanum Pen Script ("Not Awesome Hand"), under the [SIL Open Font License](assets/fonts/OFL.txt).
+The writing is under [CC BY 4.0](LICENSE) and the code under [MIT](LICENSE-CODE). The pictures are public domain and the fonts are under the SIL Open Font License: see the [picture and font credits](assets/CREDITS.md). The look is inspired by *Return of the Obra Dinn*; none of the game's art is used.
 
 - dotruru

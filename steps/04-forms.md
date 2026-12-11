@@ -1,7 +1,17 @@
 # step 4: the forms
 
 ## on the page
-**step 4:** forms. questionnaires, plus someone who knew you as a kid.
+**Step 4 · Get assessed**
+
+**Fill in the forms**
+
+**What happens**
+
+Your provider asks you to fill in questionnaires. Ideally, they also hear from someone who knew you as a child.
+
+**What to do**
+
+Ask a relative who remembers you as a child to help. If nobody can, ask a partner or close friend who knows you well now.
 
 ## the longer version
 Assessments usually have three parts: rating scales (the questionnaires), a clinical interview, and ideally information from someone else or from school reports. The ideal person is someone who knew you well as a child. If nobody like that can help, someone who knows you well now, such as a partner or close friend, can be used instead.

@@ -1,13 +1,23 @@
 # step 1: write it down
 
 ## on the page
-**step 1:** write down what's hard. since when. what it costs you. old school reports count.
+**Step 1 · Before your GP**
+
+**Write down your examples**
+
+**What happens**
+
+You collect real examples from your life. The assessment will ask about your childhood as well as how things are now.
+
+**What to do**
+
+Write down what you find hard, when it started and what it costs you. Look for old school reports too.
 
 ## the longer version
 An adult ADHD assessment looks at your childhood as well as your life now, because some symptoms should have been there when you were a child. Write down what's hard, how long it's been like that, and what it costs you. Old school reports, social services reports or previous clinical reports all help if you have them.
 
 ## as a woman
-"you seem fine" is the mask working. write what it costs to look fine.
+People may say you seem fine because you’ve learned to hide it. Write down how much effort that takes.
 
 Women and girls with ADHD are more likely to be overlooked when they've learned to mask or compensate for their difficulties, and that compensating can delay a referral. School reports may also have missed quieter symptoms in girls, so write down the effort it takes, not only the results.
 

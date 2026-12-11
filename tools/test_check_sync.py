@@ -10,20 +10,24 @@ from tools import check_sync
 PAGE = """<main>
 <section class="step" data-step="0">
   <div class="main">
-    <p class="line"><span class="n">step 0:</span> do the asrs. <span data-mark="under">18 questions</span>.</p>
-    <p class="src">sources: <a href="x">kessler</a></p>
+    <p class="k">Step 0</p><h2>Do the ASRS</h2><p class="body">18 questions.</p>
   </div>
-  <p class="wnote" data-mark="tick">screens can miss women.</p>
+  <aside class="wnote"><div class="who"><img src="x.png" alt=""><b>As a woman</b></div><p>Screens can miss women.</p></aside>
+  <p class="src">sources: <a href="x">kessler</a></p>
 </section>
 <section class="step" data-step="1">
-  <div class="main"><p class="line"><span class="n">step 1:</span> write it down.</p></div>
+  <div class="main"><p class="k">Step 1</p><h2>Write it down</h2></div>
 </section>
 </main>"""
 
 MD0 = """# step 0
 
 ## on the page
-STEP 0: Do the ASRS. 18 questions.
+**Step 0**
+
+**Do the ASRS**
+
+18 questions.
 
 ## the longer version
 blah
@@ -34,7 +38,7 @@ Screens can miss women.
 ## sources
 - x
 """
-MD1 = "# step 1\n\n## on the page\nstep 1: write it down.\n\n## sources\n- y\n"
+MD1 = "# step 1\n\n## on the page\n**Step 1**\n\n**write it down**\n\n## sources\n- y\n"
 
 
 def repo(page=PAGE, files=None):
@@ -60,13 +64,16 @@ class CheckSync(unittest.TestCase):
     def test_normalise_ignores_markdown_strike_and_bold(self):
         self.assertEqual(check_sync.normalise("don't ~~ask nicely.~~ **say:**"), "don't ask nicely. say:")
 
-    def test_page_steps_reads_main_without_sources_and_note(self):
+    def test_normalise_reads_markdown_links_as_their_words(self):
+        self.assertEqual(check_sync.normalise("fill in [this form](https://x.org/a).pdf"), "fill in this form.pdf")
+
+    def test_page_steps_reads_main_and_note_without_label_or_sources(self):
         steps = check_sync.page_steps(PAGE)
-        self.assertEqual(steps["0"], {"main": "step 0: do the asrs. 18 questions.", "note": "screens can miss women."})
+        self.assertEqual(steps["0"], {"main": "step 0 do the asrs 18 questions.", "note": "screens can miss women."})
         self.assertEqual(steps["1"]["note"], "")
 
     def test_md_step_reads_sections(self):
-        self.assertEqual(check_sync.md_step(MD1), {"main": "step 1: write it down.", "note": ""})
+        self.assertEqual(check_sync.md_step(MD1), {"main": "step 1 write it down", "note": ""})
 
     def test_md_note_is_first_paragraph_only(self):
         md = "## on the page\nx\n\n## as a woman\nshort note.\n\nlonger explanation here.\n"
@@ -96,7 +103,7 @@ class CheckSync(unittest.TestCase):
         self.assertIn("step 0: more than one steps/00-*.md", out)
 
     def test_section_without_main_block_names_step(self):
-        page = PAGE.replace('<div class="main"><p class="line"><span class="n">step 1:</span> write it down.</p></div>',
+        page = PAGE.replace('<div class="main"><p class="k">Step 1</p><h2>Write it down</h2></div>',
                             '<p class="line">step 1: write it down.</p>')
         code, out = run(repo(page=page))
         self.assertEqual(code, 1)

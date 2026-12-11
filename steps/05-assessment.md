@@ -1,13 +1,23 @@
 # step 5: the assessment
 
 ## on the page
-**step 5:** the assessment. a long call about your whole life. bring your list from step 1.
+**Step 5 · Get assessed**
+
+**Have the assessment**
+
+**What happens**
+
+You have a long interview about your childhood and your life now, often by video call. It can take 90 minutes to 3 hours.
+
+**What to do**
+
+Keep your notes from step 1 in front of you and give real examples. You may need a second appointment.
 
 ## the longer version
 The assessment is a detailed interview about how you grew up and how things are now. It's usually done by video call, though some services offer it face to face. Expect anything from 90 minutes to 3 hours, and sometimes a second appointment.
 
 ## as a woman
-talk about the effort, not the result. a high iq doesn't rule it out.
+Talk about how hard you work to keep up, even if your results look good. A high IQ doesn’t rule out ADHD.
 
 Adults with ADHD and a high IQ show the same patterns of difficulty as adults with ADHD and an average IQ.
 

@@ -15,8 +15,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def normalise(s: str) -> str:
-    s = re.sub(r"<(br|/?p|/?div)\b[^>]*>", " ", s)  # block breaks become spaces
+    s = re.sub(r"<(br|/?p|/?div|/?h[1-6])\b[^>]*>", " ", s)  # block breaks become spaces
     s = re.sub(r"<[^>]+>", "", s)  # inline tags vanish
+    s = re.sub(r"\[([^\]]+)\]\([^)\s]+\)", r"\1", s)  # markdown links keep only their words
     s = re.sub(r"~~|\*\*", "", s)  # markdown strike/bold in steps/*.md
     s = html.unescape(s).lower()
     return re.sub(r"\s+", " ", s).strip()
@@ -24,14 +25,14 @@ def normalise(s: str) -> str:
 
 def page_steps(page: str) -> dict:
     steps = {}
-    for n, body in re.findall(r'<section class="step" data-step="(\d+)">(.*?)</section>', page, re.S):
+    for n, body in re.findall(r'<section class="step" data-step="(\d+)"[^>]*>(.*?)</section>', page, re.S):
         m = re.search(r'<div class="main">(.*?)</div>', body, re.S)
         if not m:
             steps[n] = None
             continue
-        main = re.sub(r'<p class="src">.*?</p>', "", m.group(1), flags=re.S)
-        note = re.search(r'<p class="wnote"[^>]*>(.*?)</p>', body, re.S)
-        steps[n] = {"main": normalise(main), "note": normalise(note.group(1)) if note else ""}
+        # the card's "As a woman" label sits in a div before the note itself
+        note = re.search(r'<aside class="wnote">.*?<p>(.*?)</p>', body, re.S)
+        steps[n] = {"main": normalise(m.group(1)), "note": normalise(note.group(1)) if note else ""}
     return steps
 
 
